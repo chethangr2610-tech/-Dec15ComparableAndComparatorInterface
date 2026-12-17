@@ -120,7 +120,8 @@ public class Main{
 			float heightt = sc.nextFloat();
 			
 			ts.add(new Student1(idd, name, heightt));
-		}
+		}	
+		sc.close();
 		
 		System.out.println(ts);
 	}
